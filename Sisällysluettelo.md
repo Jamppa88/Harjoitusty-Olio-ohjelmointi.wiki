@@ -1,5 +1,3 @@
-## Sisällysluettelo
-
 * Tietoa tekijästä
 * Yleiskuvaus
 * Kohdeyleisö
