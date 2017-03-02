@@ -9,4 +9,4 @@
 * Työn aikataulutus
 
 
-[Seuraava sivu ->]()
+[Seuraava sivu ->](https://github.com/Jamppa88/Harjoitusty-Olio-ohjelmointi/wiki/Tietoa-tekij%C3%A4st%C3%A4)
