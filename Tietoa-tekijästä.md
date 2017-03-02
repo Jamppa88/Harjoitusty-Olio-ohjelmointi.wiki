@@ -4,4 +4,4 @@ Olen 28-vuotias perheellinen mies, ja hyvin innostunut ohjelmoinnin ihmeellisest
 
 
 |[Seuraava sivu ->](https://github.com/Jamppa88/Harjoitusty-Olio-ohjelmointi/wiki/Yleiskuvaus)|
-|*-*|
+|:-:|
