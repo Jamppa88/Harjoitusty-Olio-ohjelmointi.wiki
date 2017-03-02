@@ -9,5 +9,5 @@
 * Työn aikataulutus
 
 
-|[<- Alkuun]()|[Seuraava sivu ->](https://github.com/Jamppa88/Harjoitusty-Olio-ohjelmointi/wiki/Tietoa-tekij%C3%A4st%C3%A4)|
+|[<- Alkuun](https://github.com/Jamppa88/Harjoitusty-Olio-ohjelmointi/wiki)|[Seuraava sivu ->](https://github.com/Jamppa88/Harjoitusty-Olio-ohjelmointi/wiki/Tietoa-tekij%C3%A4st%C3%A4)|
 |:-:|:-:|
