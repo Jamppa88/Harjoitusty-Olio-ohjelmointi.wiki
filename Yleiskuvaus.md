@@ -8,5 +8,5 @@ Sovelluksessa on monta eri näyttötilaa, Character Stats, Inventory, Spell Book
 
 Sovelluksen tavoite on olla jatkuvasti kehittyvä, eli käyttäjä pystyy itse lisäämään tarvittavia tietoja. Jos myös aikataulu antaa myöten, mahdollisesti käyttäjä pystyisi importaamaan .xml -tiedostosta lisäsisältöä.
 
-|[Seuraava sivu ->]()|
-|:-:|
+|[<- Edellinen sivu](https://github.com/Jamppa88/Harjoitusty-Olio-ohjelmointi/wiki/Tietoa-tekij%C3%A4st%C3%A4)|[Seuraava sivu ->]()|
+|:-:|:-:|
