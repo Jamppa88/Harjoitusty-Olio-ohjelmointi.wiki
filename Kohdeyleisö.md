@@ -7,5 +7,5 @@ Esimerkki: Iiro Insinööri
 * Iiro on innokas 5e:n pelaaja, ja kokee tarpeen käyttää hänen tablettiaan apuna pelissä
 
 
-|[<- Edellinen sivu](https://github.com/Jamppa88/Harjoitusty-Olio-ohjelmointi/wiki/Yleiskuvaus)|[Seuraava sivu ->]()|
+|[<- Edellinen sivu](https://github.com/Jamppa88/Harjoitusty-Olio-ohjelmointi/wiki/Yleiskuvaus)|[Seuraava sivu ->](https://github.com/Jamppa88/Harjoitusty-Olio-ohjelmointi/wiki/K%C3%A4ytt%C3%B6ymp%C3%A4rist%C3%B6)|
 |:-:|:-:|
