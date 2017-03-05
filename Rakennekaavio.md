@@ -10,5 +10,5 @@ Ohjelmaan tulee lisäksi listoja tai kokoelmia eri luokista, mutta ne eivät eri
 
 [Protoon ->](https://ninjamock.com/s/F158J)
 
-|[<- Edellinen sivu](https://github.com/Jamppa88/Harjoitusty-Olio-ohjelmointi/wiki/Vaatimuslista)|[Seuraava sivu ->](https://github.com/Jamppa88/Harjoitusty-Olio-ohjelmointi/wiki/Vaatimuslista)|
+|[<- Edellinen sivu](https://github.com/Jamppa88/Harjoitusty-Olio-ohjelmointi/wiki/Vaatimuslista)|[Seuraava sivu ->](https://github.com/Jamppa88/Harjoitusty-Olio-ohjelmointi/wiki/Työnjako)|
 |:-:|:-:|
