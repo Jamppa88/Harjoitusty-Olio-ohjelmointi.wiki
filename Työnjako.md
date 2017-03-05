@@ -11,7 +11,7 @@
 |12-13|Hahmon luonti|5|-|Jani|
 |14|Hahmosivu, pääkäyttöliittymä|5|-|Jani|
 |15-16|Hahmosivu, alasivut|8|-|Jani|
-|16|Viimeistely, toimivuuden tarkistus|5|-|Jani|
+|16|Viimeistely, toimivuuden tarkistus, raportti|8|-|Jani|
 
 |[<- Edellinen sivu](https://github.com/Jamppa88/Harjoitusty-Olio-ohjelmointi/wiki/Rakennekaavio)|[Alkuun ->](https://github.com/Jamppa88/Harjoitusty-Olio-ohjelmointi/wiki/Home)|
 |:-:|:-:|
