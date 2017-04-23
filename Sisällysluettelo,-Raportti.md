@@ -9,5 +9,5 @@
 
 
 
-|[<- Alkuun](https://github.com/Jamppa88/Harjoitusty-Olio-ohjelmointi/wiki)|[Seuraava sivu ->](https://github.com/Jamppa88/Harjoitusty-Olio-ohjelmointi/wiki/)|
+|[<- Alkuun](https://github.com/Jamppa88/Harjoitusty-Olio-ohjelmointi/wiki)|[Seuraava sivu ->](https://github.com/Jamppa88/Harjoitusty-Olio-ohjelmointi/wiki/Johdanto,-Raportti)|
 |:-:|:-:|
