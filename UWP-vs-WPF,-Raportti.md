@@ -9,6 +9,7 @@ UWP:n suurin etu on RelativePanel-komponentin käyttö, jolla voi sijoittaa muit
 * UWP:n tiedon tallennus toimii C#-koodissa hyvin eri tavalla kuin WPF-alustalla.
 
 Kun WPF-alustalla käytetään yleensä StreamWriter-oliota tiedostojen kirjoitukseen, UWP:ssa tiedostot toimivatkin hyvin eri tavalla. UWP käyttää StorageFolder-muotoisia oliota kansioden käsittelyyn, ja StoragaFile-olioita tiedostoihin. Näistä lisää myöhemmin, koska näiden kanssa oli monia haasteita työn kanssa.
+![](https://github.com/Jamppa88/Harjoitusty-Olio-ohjelmointi/blob/master/SaveToFile.PNG)
 
 ### Miksi UWP?
 UWP:n käyttö oli tietoinen valinta projektiini, koska halusin kehittää ohjelman mobiilialustat mielessä. UWP:n kautta sain paljon hyvää kokemusta mobiililaitteiden tiedon käsittelyyn. Suurimmilta osin kuitenkin UWP toimii samalla tapaa kuin WPF, joten kaikkea ei tarvinnut opetella alusta alkaen.
