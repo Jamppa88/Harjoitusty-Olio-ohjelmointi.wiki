@@ -35,6 +35,18 @@ Näiden avulla lisäsin ne sitten ListView-elementtiin, johon jouduin tekemään
 
 Varsinaisessa sivun C#-koodissa liitin ListView:lle resurssin.
 
+### Haaste 3: Popup-ikkuna
+Pääsivua tehdessä tajusin, että valittaessa hahmon syntyy popup-ikkuna, joka näyttää perustiedot valitusta hahmosta, ja mahdollistaa  valinnan tai poiston. Tätä varten minun piti siis luoda oma popup-ikkuna.
+
+![](https://github.com/Jamppa88/Harjoitusty-Olio-ohjelmointi/blob/master/Popup_XAML.PNG)
+>Popupin teko XAMLissa
+
+![](https://github.com/Jamppa88/Harjoitusty-Olio-ohjelmointi/blob/master/Popup.PNG)
+>Popup käyttöliittymässä
+
+### Muut
+Ohjelman teon aikana tuli useita eri haasteita vastaan, mutta suurin osa oli niin pieniä, ettei niitä kannata mainita erityisesti. Tälläisiä olivat mm. tietotyyppimuunnokset XAML-elementteihin, haku eri paneelien sisällä olevista elementeistä yms. Näiden ratkaisut olivat helppoja, joten en suuremmin näe syytä avata jokaista näistä.
+
 
 
 |[<- Edellinen sivu](https://github.com/Jamppa88/Harjoitusty-Olio-ohjelmointi/wiki/Aikataulun-toteuma,-Raportti)|[Seuraava sivu ->](https://github.com/Jamppa88/Harjoitusty-Olio-ohjelmointi/wiki/N%C3%A4ytteet,-Raportti)|
